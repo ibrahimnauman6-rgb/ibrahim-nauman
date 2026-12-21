@@ -8,6 +8,7 @@ description: >+
   quote.
 
 date: 2026-12-21
+cover: /ibrahim-nauman/images/enpower-diesel-generator-price-financing-hero.png
 cover_alt: Diesel generator outside a factory office, with lease papers on the desk
 ---
 Plenty of factories and commercial buildings don't pay for a standby set out of their own pocket. They lease it, take it on ijarah from an Islamic bank, or fold it into a wider machinery facility. Once a lender sits between you and the dealer, the diesel generator price in Pakistan you were quoted stops being just a number. It becomes a document the bank reads, checks and pays against.
